@@ -17,5 +17,5 @@ https://drive.google.com/drive/folders/1W0em-lqCcbHOpb2c3n_5P68VfPnTVJOv?usp=sha
 **Numbeo**
 * API key
 g1qic1xvvmr7h7
-*Documentation*
+*Documentation
 https://www.numbeo.com/api/doc.jsp
